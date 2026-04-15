@@ -1,0 +1,1 @@
+# StockMind-PC-AI-Inventory
